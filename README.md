@@ -1,7 +1,8 @@
 # StockSense — Retail Inventory Demand & Budget Optimizer
 
 StockSense is a retail inventory forecasting and budget-prioritized reorder web app built with Python, Scikit-learn, Streamlit, and Plotly. It predicts 7-day product demand from historical sales, recommends reorder quantities, and allocates a user-defined budget using a priority ratio.
-
+## Live Demo
+https://stocksense-9jz9yntdxs2y8gn3qhusvy.streamlit.app/
 ## Tech Stack
 - **Python**
 - **Pandas & NumPy** (data processing, lag & rolling features)
